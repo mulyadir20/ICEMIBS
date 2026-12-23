@@ -8,6 +8,7 @@ import Hero from '../components/Hero';
 import Navbar from '../components/Navbar';
 import Registration from '../components/Registration';
 import Speakers from '../components/Speakers';
+import ThemeBand from '../components/ThemeBand';
 import Timeline from '../components/Timeline';
 import Topics from '../components/Topics';
 
@@ -27,6 +28,7 @@ export default function Landing({ conference }) {
                 <main>
                     <Hero conference={conference} />
                     <About conference={conference} />
+                    <ThemeBand conference={conference} />
                     <Speakers conference={conference} />
                     <Timeline conference={conference} />
                     <Topics conference={conference} />

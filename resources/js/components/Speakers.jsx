@@ -1,55 +1,36 @@
-import SectionHeading from './SectionHeading';
-
-function initialsOf(name) {
-    return name
-        .replace(
-            /^(Prof\.|Dr\.|Assoc\.|Hj\.|H\.|Lc\.|LL\.M\.|M\.A\.|M\.Ag\.|S\.Ag\.|M\.Si\.|M\.Hum\.)\s*/g,
-            '',
-        )
-        .split(/\s+/)
-        .filter((word) => /^[A-Z]/.test(word))
-        .slice(0, 2)
-        .map((word) => word[0])
-        .join('');
-}
-
 export default function Speakers({ conference }) {
     return (
-        <section id="pembicara" className="scroll-mt-20 border-y border-stone-200/60 bg-cream py-20 md:py-24">
+        <section id="pembicara" className="scroll-mt-20 bg-white py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
-                <SectionHeading
-                    title="Pembicara Konferensi"
-                    description="Akademisi dan pimpinan lembaga pendidikan Islam dari berbagai negara."
-                />
+                <div className="max-w-2xl">
+                    <h2 className="font-heading text-2xl font-bold tracking-tight text-stone-900 md:text-3xl">
+                        Pembicara
+                    </h2>
+                    <p className="mt-3 text-sm leading-relaxed text-stone-500 md:text-base">
+                        Akademisi dan pimpinan lembaga pendidikan Islam dari berbagai negara.
+                    </p>
+                </div>
 
-                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+                <div className="mt-10 border-t border-stone-200">
                     {conference.speakers.map((speaker) => (
                         <article
                             key={speaker.name}
-                            className="rounded-2xl border border-stone-200 bg-white p-6 text-center"
+                            className="grid gap-1 border-b border-stone-200 py-5 sm:grid-cols-[9rem_1fr_6rem] sm:items-baseline sm:gap-6"
                         >
-                            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-gold-light font-heading text-xl font-bold text-gold-hover">
-                                {initialsOf(speaker.name)}
-                            </div>
-
-                            <span className="mt-4 block text-xs font-semibold text-gold-deep">
+                            <span className="text-sm font-semibold text-gold-deep">
                                 {speaker.role}
                             </span>
-                            <h3 className="mt-1 font-heading text-sm leading-snug font-bold text-stone-900">
-                                {speaker.name}
-                            </h3>
-                            <p className="mt-1 text-xs leading-relaxed text-stone-500">
-                                {speaker.affiliation}
-                            </p>
-                            <p className="mt-3 text-xs font-medium text-stone-400">
+                            <div>
+                                <h3 className="font-heading text-base font-bold text-stone-900">
+                                    {speaker.name}
+                                </h3>
+                                <p className="mt-0.5 text-sm text-stone-500">
+                                    {speaker.affiliation}
+                                </p>
+                            </div>
+                            <span className="text-sm text-stone-400 sm:text-right">
                                 {speaker.flag} {speaker.country}
-                            </p>
-
-                            {!speaker.confirmed && (
-                                <span className="mt-3 inline-block text-xs text-amber-700">
-                                    Konfirmasi menyusul
-                                </span>
-                            )}
+                            </span>
                         </article>
                     ))}
                 </div>

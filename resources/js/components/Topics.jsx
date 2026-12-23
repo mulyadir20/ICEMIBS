@@ -1,34 +1,28 @@
-import SectionHeading from './SectionHeading';
-
 export default function Topics({ conference }) {
     return (
         <section id="tema" className="scroll-mt-20 border-y border-stone-200/60 bg-cream py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
-                <SectionHeading
-                    title="Tema & Sub-tema"
-                    description="Abstrak dan makalah dapat diajukan pada salah satu sub-tema berikut."
-                />
+                <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
+                    <div className="lg:col-span-4">
+                        <h2 className="font-heading text-2xl font-bold tracking-tight text-stone-900 md:text-3xl">
+                            Sub-tema
+                        </h2>
+                        <p className="mt-3 text-sm leading-relaxed text-stone-500 md:text-base">
+                            Abstrak dan makalah dapat diajukan pada salah satu dari{' '}
+                            {conference.topics.length} sub-tema berikut.
+                        </p>
+                    </div>
 
-                <blockquote className="mx-auto max-w-3xl rounded-2xl border border-gold/30 bg-white p-6 text-center md:p-8">
-                    <p className="text-sm font-semibold text-gold-deep">Tema Utama</p>
-                    <p className="mt-2 font-heading text-base leading-snug font-semibold text-stone-900 md:text-lg">
-                        {conference.theme}
-                    </p>
-                    <p className="mt-2 text-sm text-stone-500">{conference.theme_id}</p>
-                </blockquote>
-
-                <div className="mx-auto mt-10 grid max-w-4xl gap-3 sm:grid-cols-2">
-                    {conference.topics.map((topic) => (
-                        <div
-                            key={topic}
-                            className="flex min-w-0 items-start gap-2.5 rounded-xl border border-stone-200 bg-white px-4 py-3"
-                        >
-                            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />
-                            <p className="min-w-0 text-sm leading-relaxed text-stone-600 [overflow-wrap:anywhere]">
+                    <ol className="grid gap-x-10 sm:grid-cols-2 lg:col-span-8">
+                        {conference.topics.map((topic) => (
+                            <li
+                                key={topic}
+                                className="border-b border-stone-200 py-3 text-sm leading-relaxed text-stone-600"
+                            >
                                 {topic}
-                            </p>
-                        </div>
-                    ))}
+                            </li>
+                        ))}
+                    </ol>
                 </div>
             </div>
         </section>

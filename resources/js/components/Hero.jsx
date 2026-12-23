@@ -8,7 +8,10 @@ export default function Hero({ conference }) {
         >
             <div className="container mx-auto w-full px-4 py-16 text-center md:px-8 md:py-24">
                 <h1 className="font-heading text-[clamp(1.5rem,14vw,4.5rem)] font-extrabold tracking-tight text-stone-900">
-                    ICEMIBS <span className="text-gold-hover">2027</span>
+                    ICEMIBS{' '}
+                    <span className="inline-block rounded-lg bg-gold px-2 py-0.5 align-middle text-gold-dark sm:rounded-xl sm:px-3">
+                        2027
+                    </span>
                 </h1>
 
                 <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed font-medium text-stone-700 md:text-lg">
