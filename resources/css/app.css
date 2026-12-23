@@ -7,6 +7,7 @@
 @theme {
     --color-gold: #C5A059;
     --color-gold-hover: #A67C1E;
+    --color-gold-deep: #8C6718;
     --color-gold-light: #FBF6EE;
     --color-gold-dark: #3A2B14;
     --color-cream: #FAF8F5;
@@ -39,6 +40,7 @@
 body {
     background-color: #FAF8F5;
     color: #334155;
+    overflow-wrap: anywhere;
 }
 
 @keyframes float {

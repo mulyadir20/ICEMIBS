@@ -26,27 +26,23 @@ export default function Countdown({ target }) {
     }, [target]);
 
     const items = [
-        { label: 'Hari', value: time.days },
-        { label: 'Jam', value: time.hours },
-        { label: 'Menit', value: time.minutes },
-        { label: 'Detik', value: time.seconds },
+        { label: 'hari', value: time.days },
+        { label: 'jam', value: time.hours },
+        { label: 'menit', value: time.minutes },
+        { label: 'detik', value: time.seconds },
     ];
 
     return (
-        <div className="flex items-center justify-center gap-2 sm:gap-3">
-            {items.map((item) => (
-                <div
-                    key={item.label}
-                    className="min-w-[4.25rem] rounded-xl border border-stone-200 bg-white px-2 py-3 text-center sm:min-w-[5rem]"
-                >
-                    <span className="block font-heading text-2xl font-bold text-stone-900">
-                        {String(item.value).padStart(2, '0')}
-                    </span>
-                    <span className="mt-0.5 block text-[10px] font-semibold tracking-wider text-stone-400 uppercase">
-                        {item.label}
-                    </span>
-                </div>
+        <p className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-1 text-sm text-stone-500">
+            {items.map((item, index) => (
+                <span key={item.label} className="whitespace-nowrap">
+                    {index > 0 && <span className="mr-2 text-gold">·</span>}
+                    <span className="font-heading text-xl font-bold text-stone-900 sm:text-2xl">
+                        {item.value}
+                    </span>{' '}
+                    {item.label}
+                </span>
             ))}
-        </div>
+        </p>
     );
 }

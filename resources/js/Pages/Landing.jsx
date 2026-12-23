@@ -1,5 +1,6 @@
 import { Head } from '@inertiajs/react';
 import About from '../components/About';
+import Activities from '../components/Activities';
 import Contact from '../components/Contact';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import Footer from '../components/Footer';
@@ -29,6 +30,7 @@ export default function Landing({ conference }) {
                     <Speakers conference={conference} />
                     <Timeline conference={conference} />
                     <Topics conference={conference} />
+                    <Activities conference={conference} />
                     <Registration conference={conference} />
                     <Contact conference={conference} />
                 </main>

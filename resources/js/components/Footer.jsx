@@ -1,3 +1,5 @@
+import Phone from './Phone';
+
 const quickLinks = [
     { name: 'Tentang', href: '#tentang' },
     { name: 'Pembicara', href: '#pembicara' },
@@ -17,7 +19,7 @@ export default function Footer({ conference }) {
                         <span className="font-heading text-lg font-extrabold text-white">
                             ICEMIBS
                         </span>
-                        <span className="rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold text-white">
+                        <span className="rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold text-gold-dark">
                             2027
                         </span>
                     </div>
@@ -29,7 +31,7 @@ export default function Footer({ conference }) {
 
                 {/* Quick Links */}
                 <div>
-                    <h4 className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
+                    <h4 className="text-sm font-semibold text-gold">
                         Tautan
                     </h4>
                     <ul className="mt-4 space-y-2 text-sm">
@@ -48,7 +50,7 @@ export default function Footer({ conference }) {
 
                 {/* Contact */}
                 <div>
-                    <h4 className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
+                    <h4 className="text-sm font-semibold text-gold">
                         Kontak
                     </h4>
                     <ul className="mt-4 space-y-2 text-sm">
@@ -60,7 +62,7 @@ export default function Footer({ conference }) {
                                     rel="noopener noreferrer"
                                     className="transition-colors hover:text-gold"
                                 >
-                                    {contact.name} · {contact.phone}
+                                    {contact.name} · <Phone value={contact.phone} />
                                 </a>
                             </li>
                         ))}

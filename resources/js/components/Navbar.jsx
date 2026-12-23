@@ -6,6 +6,7 @@ const navLinks = [
     { name: 'Pembicara', href: '#pembicara' },
     { name: 'Tanggal Penting', href: '#tanggal-penting' },
     { name: 'Tema', href: '#tema' },
+    { name: 'Agenda', href: '#agenda' },
     { name: 'Registrasi', href: '#biaya' },
     { name: 'Kontak', href: '#kontak' },
 ];
@@ -21,13 +22,13 @@ export default function Navbar({ conference }) {
                     <span className="font-heading text-xl font-extrabold tracking-tight text-stone-900">
                         ICEMIBS
                     </span>
-                    <span className="rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold tracking-wider text-white">
+                    <span className="hidden rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold tracking-wider text-gold-dark sm:inline">
                         2027
                     </span>
                 </a>
 
                 {/* Desktop Menu */}
-                <nav className="hidden items-center gap-7 lg:flex" aria-label="Navigasi utama">
+                <nav className="hidden items-center gap-6 lg:flex" aria-label="Navigasi utama">
                     {navLinks.map((link) => (
                         <a
                             key={link.name}
@@ -42,7 +43,7 @@ export default function Navbar({ conference }) {
                 <div className="hidden lg:block">
                     <a
                         href={conference.register_url}
-                        className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-gold-hover"
+                        className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-gold-dark transition-colors hover:bg-gold-dark hover:text-white"
                     >
                         Registrasi
                     </a>
@@ -83,7 +84,7 @@ export default function Navbar({ conference }) {
                         <a
                             href={conference.register_url}
                             onClick={() => setIsMenuOpen(false)}
-                            className="mt-4 mb-2 rounded-full bg-gold px-5 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-gold-hover"
+                            className="mt-4 mb-2 rounded-full bg-gold px-5 py-3 text-center text-sm font-semibold text-gold-dark transition-colors hover:bg-gold-dark hover:text-white"
                         >
                             Registrasi
                         </a>

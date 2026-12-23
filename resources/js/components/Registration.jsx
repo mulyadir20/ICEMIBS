@@ -1,17 +1,27 @@
 import SectionHeading from './SectionHeading';
 
+function Price({ value }) {
+    const [currency, ...amount] = value.split(' ');
+
+    return (
+        <>
+            {currency} <span className="whitespace-nowrap">{amount.join(' ')}</span>
+        </>
+    );
+}
+
 export default function Registration({ conference }) {
     return (
-        <section id="biaya" className="bg-white py-20 md:py-24">
+        <section id="biaya" className="scroll-mt-20 bg-cream py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
                 <SectionHeading
-                    eyebrow="Registrasi"
                     title="Biaya & Fasilitas"
                     description="Biaya dalam IDR untuk peserta nasional dan USD untuk peserta internasional."
                 />
 
-                <div className="mx-auto max-w-4xl overflow-x-auto rounded-2xl border border-stone-200">
-                    <table className="w-full min-w-[36rem] text-left text-sm">
+                {/* Tabel: layar sedang ke atas */}
+                <div className="mx-auto hidden max-w-4xl overflow-x-auto rounded-2xl border border-stone-200 md:block">
+                    <table className="w-full text-left text-sm">
                         <thead className="bg-cream-muted text-stone-700">
                             <tr>
                                 <th scope="col" className="px-5 py-4 font-semibold">
@@ -31,13 +41,43 @@ export default function Registration({ conference }) {
                                     <td className="px-5 py-4 font-medium text-stone-800">
                                         {row.category}
                                     </td>
-                                    <td className="px-5 py-4 text-stone-600">{row.offline}</td>
-                                    <td className="px-5 py-4 text-stone-600">{row.online}</td>
+                                    <td className="px-5 py-4 text-stone-600">
+                                        <Price value={row.offline} />
+                                    </td>
+                                    <td className="px-5 py-4 text-stone-600">
+                                        <Price value={row.online} />
+                                    </td>
                                 </tr>
                             ))}
                         </tbody>
                     </table>
                 </div>
+
+                {/* Kartu: ponsel */}
+                <ul className="mx-auto max-w-4xl space-y-3 md:hidden">
+                    {conference.fees.map((row) => (
+                        <li
+                            key={row.category}
+                            className="rounded-2xl border border-stone-200 bg-white p-4"
+                        >
+                            <p className="font-semibold text-stone-800">{row.category}</p>
+                            <dl className="mt-2 flex flex-wrap gap-x-6 gap-y-2 text-sm text-stone-600">
+                                <div>
+                                    <dt className="text-xs text-stone-400">Offline</dt>
+                                    <dd className="font-medium">
+                                        <Price value={row.offline} />
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt className="text-xs text-stone-400">Online</dt>
+                                    <dd className="font-medium">
+                                        <Price value={row.online} />
+                                    </dd>
+                                </div>
+                            </dl>
+                        </li>
+                    ))}
+                </ul>
 
                 <div className="mx-auto mt-12 grid max-w-4xl gap-10 md:grid-cols-2">
                     <div>

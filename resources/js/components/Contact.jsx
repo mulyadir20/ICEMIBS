@@ -1,11 +1,11 @@
+import Phone from './Phone';
 import SectionHeading from './SectionHeading';
 
 export default function Contact({ conference }) {
     return (
-        <section id="kontak" className="bg-cream py-20 md:py-24">
+        <section id="kontak" className="scroll-mt-20 bg-white py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
                 <SectionHeading
-                    eyebrow="Kontak"
                     title="Narahubung"
                     description="Hubungi panitia untuk informasi seputar konferensi dan registrasi."
                 />
@@ -13,7 +13,7 @@ export default function Contact({ conference }) {
                 <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
                     {/* Contact persons */}
                     <div className="rounded-2xl border border-stone-200 bg-white p-6">
-                        <h3 className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
+                        <h3 className="text-sm font-semibold text-gold-deep">
                             Contact Person
                         </h3>
                         <ul className="mt-4 divide-y divide-stone-100">
@@ -23,13 +23,13 @@ export default function Contact({ conference }) {
                                         href={`https://wa.me/${contact.wa}`}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="group flex items-center justify-between gap-4 py-3"
+                                        className="group flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-3"
                                     >
                                         <span className="text-sm font-medium text-stone-700 group-hover:text-gold">
                                             {contact.name}
                                         </span>
                                         <span className="text-sm text-stone-500 group-hover:text-gold">
-                                            {contact.phone}
+                                            <Phone value={contact.phone} />
                                         </span>
                                     </a>
                                 </li>
@@ -39,7 +39,7 @@ export default function Contact({ conference }) {
 
                     {/* Information */}
                     <div className="rounded-2xl border border-stone-200 bg-white p-6">
-                        <h3 className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
+                        <h3 className="text-sm font-semibold text-gold-deep">
                             Informasi
                         </h3>
                         <ul className="mt-4 space-y-3 text-sm text-stone-600">
@@ -79,7 +79,7 @@ export default function Contact({ conference }) {
                 <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
                     <a
                         href={conference.register_url}
-                        className="w-full rounded-full bg-gold px-8 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-gold-hover sm:w-auto"
+                        className="w-full rounded-full bg-gold px-8 py-3.5 text-center text-sm font-bold text-gold-dark transition-colors hover:bg-gold-dark hover:text-white sm:w-auto"
                     >
                         Registrasi Sekarang
                     </a>

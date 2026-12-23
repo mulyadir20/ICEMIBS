@@ -15,11 +15,10 @@ function initialsOf(name) {
 
 export default function Speakers({ conference }) {
     return (
-        <section id="pembicara" className="border-y border-stone-200/60 bg-cream py-20 md:py-24">
+        <section id="pembicara" className="scroll-mt-20 border-y border-stone-200/60 bg-cream py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
                 <SectionHeading
-                    eyebrow="Pembicara"
-                    title="Meet the Speakers"
+                    title="Pembicara Konferensi"
                     description="Akademisi dan pimpinan lembaga pendidikan Islam dari berbagai negara."
                 />
 
@@ -33,7 +32,7 @@ export default function Speakers({ conference }) {
                                 {initialsOf(speaker.name)}
                             </div>
 
-                            <span className="mt-4 block text-[10px] font-bold tracking-widest text-gold uppercase">
+                            <span className="mt-4 block text-xs font-semibold text-gold-deep">
                                 {speaker.role}
                             </span>
                             <h3 className="mt-1 font-heading text-sm leading-snug font-bold text-stone-900">
@@ -47,7 +46,7 @@ export default function Speakers({ conference }) {
                             </p>
 
                             {!speaker.confirmed && (
-                                <span className="mt-3 inline-block text-[10px] font-medium text-amber-600">
+                                <span className="mt-3 inline-block text-xs text-amber-700">
                                     Konfirmasi menyusul
                                 </span>
                             )}
