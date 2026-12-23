@@ -51,7 +51,7 @@ export default function Registration({ conference }) {
                         {/* Tabel: layar sedang ke atas */}
                         <div className="hidden overflow-x-auto rounded-xl border border-stone-200 md:block">
                             <table className="w-full text-left text-sm">
-                                <thead className="bg-gold-dark text-amber-50">
+                                <thead className="bg-navy text-amber-50">
                                     <tr>
                                         <th scope="col" className="px-5 py-4 font-semibold">
                                             Kategori Peserta

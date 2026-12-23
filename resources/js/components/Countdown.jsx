@@ -36,7 +36,7 @@ export default function Countdown({ target }) {
         <p className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-1 text-sm text-stone-500">
             {items.map((item, index) => (
                 <span key={item.label} className="whitespace-nowrap">
-                    {index > 0 && <span className="mr-2 text-gold">·</span>}
+                    {index > 0 && <span className="mr-2 text-terracotta">·</span>}
                     <span className="font-heading text-xl font-bold text-stone-900 sm:text-2xl">
                         {item.value}
                     </span>{' '}

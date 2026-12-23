@@ -1,6 +1,6 @@
 export default function ThemeBand({ conference }) {
     return (
-        <section className="bg-gold-dark py-20 text-amber-50 md:py-28">
+        <section className="bg-gradient-to-br from-navy to-navy-soft py-20 text-amber-50 md:py-28">
             <div className="container mx-auto px-4 md:px-8">
                 <p className="text-sm font-semibold text-gold">Tema Konferensi</p>
 

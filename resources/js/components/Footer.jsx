@@ -11,7 +11,7 @@ const quickLinks = [
 
 export default function Footer({ conference }) {
     return (
-        <footer className="bg-gold-dark text-amber-100/70">
+        <footer className="bg-navy text-amber-100/70">
             <div className="container mx-auto grid gap-10 px-4 py-14 md:grid-cols-3 md:px-8">
                 {/* Brand */}
                 <div>
