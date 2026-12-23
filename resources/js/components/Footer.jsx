@@ -19,7 +19,7 @@ export default function Footer({ conference }) {
                         <span className="font-heading text-lg font-extrabold text-white">
                             ICEMIBS
                         </span>
-                        <span className="rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold text-gold-dark">
+                        <span className="rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold text-navy">
                             2027
                         </span>
                     </div>

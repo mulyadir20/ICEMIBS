@@ -2,7 +2,7 @@ import SectionHeading from './SectionHeading';
 
 export default function Timeline({ conference }) {
     return (
-        <section id="tanggal-penting" className="scroll-mt-20 bg-white py-20 md:py-24">
+        <section id="tanggal-penting" className="scroll-mt-20 bg-cream-muted py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
                 <SectionHeading
                     title="Tanggal Penting"

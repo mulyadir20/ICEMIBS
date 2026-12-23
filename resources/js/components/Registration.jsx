@@ -25,7 +25,7 @@ function PlainList({ items }) {
 
 export default function Registration({ conference }) {
     return (
-        <section id="biaya" className="scroll-mt-20 bg-cream py-20 md:py-24">
+        <section id="biaya" className="scroll-mt-20 bg-white py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
                 <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
                     <div className="lg:col-span-4">

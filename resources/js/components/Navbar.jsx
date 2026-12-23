@@ -15,14 +15,14 @@ export default function Navbar({ conference }) {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     return (
-        <header className="sticky top-0 z-50 border-b border-stone-200/80 bg-cream/90 backdrop-blur-md">
+        <header className="sticky top-0 z-50 border-b border-white/10 bg-navy/95 backdrop-blur-md">
             <div className="container mx-auto flex h-16 items-center justify-between px-4 md:h-20 md:px-8">
                 {/* Wordmark */}
                 <a href="#beranda" className="flex items-center gap-2">
-                    <span className="font-heading text-xl font-extrabold tracking-tight text-stone-900">
+                    <span className="font-heading text-xl font-extrabold tracking-tight text-white">
                         ICEMIBS
                     </span>
-                    <span className="hidden rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold tracking-wider text-gold-dark sm:inline">
+                    <span className="hidden rounded-md bg-gold px-2 py-0.5 text-[10px] font-bold tracking-wider text-navy sm:inline">
                         2027
                     </span>
                 </a>
@@ -33,7 +33,7 @@ export default function Navbar({ conference }) {
                         <a
                             key={link.name}
                             href={link.href}
-                            className="text-sm font-medium text-stone-600 transition-colors hover:text-gold"
+                            className="text-sm font-medium text-amber-50/80 transition-colors hover:text-gold"
                         >
                             {link.name}
                         </a>
@@ -43,7 +43,7 @@ export default function Navbar({ conference }) {
                 <div className="hidden lg:block">
                     <a
                         href={conference.register_url}
-                        className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-gold-dark transition-colors hover:bg-gold-dark hover:text-white"
+                        className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-white"
                     >
                         Registrasi
                     </a>
@@ -55,7 +55,7 @@ export default function Navbar({ conference }) {
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
                     aria-expanded={isMenuOpen}
                     aria-label="Buka atau tutup menu navigasi"
-                    className="flex h-10 w-10 items-center justify-center text-stone-800 lg:hidden"
+                    className="flex h-10 w-10 items-center justify-center text-amber-50 lg:hidden"
                 >
                     <ion-icon
                         name={isMenuOpen ? 'close' : 'menu'}
@@ -66,7 +66,7 @@ export default function Navbar({ conference }) {
 
             {/* Mobile Menu */}
             {isMenuOpen && (
-                <div className="border-t border-stone-200 bg-white lg:hidden">
+                <div className="border-t border-white/10 bg-navy lg:hidden">
                     <nav
                         className="container mx-auto flex flex-col px-4 py-3"
                         aria-label="Navigasi mobile"
@@ -76,7 +76,7 @@ export default function Navbar({ conference }) {
                                 key={link.name}
                                 href={link.href}
                                 onClick={() => setIsMenuOpen(false)}
-                                className="border-b border-stone-100 py-3 text-sm font-medium text-stone-700 transition-colors hover:text-gold"
+                                className="border-b border-white/10 py-3 text-sm font-medium text-amber-50/80 transition-colors hover:text-gold"
                             >
                                 {link.name}
                             </a>
@@ -84,7 +84,7 @@ export default function Navbar({ conference }) {
                         <a
                             href={conference.register_url}
                             onClick={() => setIsMenuOpen(false)}
-                            className="mt-4 mb-2 rounded-full bg-gold px-5 py-3 text-center text-sm font-semibold text-gold-dark transition-colors hover:bg-gold-dark hover:text-white"
+                            className="mt-4 mb-2 rounded-full bg-gold px-5 py-3 text-center text-sm font-semibold text-navy transition-colors hover:bg-white"
                         >
                             Registrasi
                         </a>
