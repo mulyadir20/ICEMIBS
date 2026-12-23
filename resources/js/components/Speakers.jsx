@@ -15,21 +15,21 @@ function initialsOf(name) {
 
 export default function Speakers({ conference }) {
     return (
-        <section id="pembicara" className="bg-cream py-20 md:py-28">
+        <section id="pembicara" className="border-y border-stone-200/60 bg-cream py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-8">
                 <SectionHeading
-                    eyebrow="Speakers"
-                    title="Pembicara ICEMIBS 2027"
-                    description="Pertemuan akademisi dan pimpinan lembaga pendidikan Islam dari berbagai negara."
+                    eyebrow="Pembicara"
+                    title="Meet the Speakers"
+                    description="Akademisi dan pimpinan lembaga pendidikan Islam dari berbagai negara."
                 />
 
-                <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
                     {conference.speakers.map((speaker) => (
                         <article
                             key={speaker.name}
-                            className="group rounded-3xl border border-stone-200/80 bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold/40 hover:shadow-xl"
+                            className="rounded-2xl border border-stone-200 bg-white p-6 text-center"
                         >
-                            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-gold to-gold-hover font-heading text-2xl font-bold text-white shadow-lg shadow-gold/30">
+                            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-gold-light font-heading text-xl font-bold text-gold-hover">
                                 {initialsOf(speaker.name)}
                             </div>
 
@@ -42,12 +42,12 @@ export default function Speakers({ conference }) {
                             <p className="mt-1 text-xs leading-relaxed text-stone-500">
                                 {speaker.affiliation}
                             </p>
-                            <p className="mt-3 text-xs font-semibold text-stone-400">
+                            <p className="mt-3 text-xs font-medium text-stone-400">
                                 {speaker.flag} {speaker.country}
                             </p>
 
                             {!speaker.confirmed && (
-                                <span className="mt-3 inline-block rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-[10px] font-semibold text-amber-700">
+                                <span className="mt-3 inline-block text-[10px] font-medium text-amber-600">
                                     Konfirmasi menyusul
                                 </span>
                             )}

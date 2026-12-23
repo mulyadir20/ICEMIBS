@@ -1,13 +1,11 @@
 import { Head } from '@inertiajs/react';
 import About from '../components/About';
-import Activities from '../components/Activities';
 import Contact from '../components/Contact';
-import Facilities from '../components/Facilities';
-import Fees from '../components/Fees';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import Footer from '../components/Footer';
 import Hero from '../components/Hero';
 import Navbar from '../components/Navbar';
+import Registration from '../components/Registration';
 import Speakers from '../components/Speakers';
 import Timeline from '../components/Timeline';
 import Topics from '../components/Topics';
@@ -31,9 +29,7 @@ export default function Landing({ conference }) {
                     <Speakers conference={conference} />
                     <Timeline conference={conference} />
                     <Topics conference={conference} />
-                    <Activities conference={conference} />
-                    <Fees conference={conference} />
-                    <Facilities conference={conference} />
+                    <Registration conference={conference} />
                     <Contact conference={conference} />
                 </main>
 

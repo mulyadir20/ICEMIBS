@@ -33,25 +33,20 @@ export default function Countdown({ target }) {
     ];
 
     return (
-        <div>
-            <p className="mb-2 text-xs font-bold tracking-widest text-stone-500 uppercase">
-                {time.done ? 'Konferensi sedang berlangsung' : 'Menuju pelaksanaan konferensi'}
-            </p>
-            <div className="grid max-w-md grid-cols-4 gap-2 sm:gap-3">
-                {items.map((item) => (
-                    <div
-                        key={item.label}
-                        className="rounded-2xl border border-stone-200/80 bg-white/80 px-1 py-3 text-center shadow-sm backdrop-blur-sm"
-                    >
-                        <span className="block font-heading text-xl font-extrabold text-stone-900 sm:text-2xl">
-                            {String(item.value).padStart(2, '0')}
-                        </span>
-                        <span className="mt-0.5 block text-[10px] font-semibold tracking-wider text-stone-500 uppercase">
-                            {item.label}
-                        </span>
-                    </div>
-                ))}
-            </div>
+        <div className="flex items-center justify-center gap-2 sm:gap-3">
+            {items.map((item) => (
+                <div
+                    key={item.label}
+                    className="min-w-[4.25rem] rounded-xl border border-stone-200 bg-white px-2 py-3 text-center sm:min-w-[5rem]"
+                >
+                    <span className="block font-heading text-2xl font-bold text-stone-900">
+                        {String(item.value).padStart(2, '0')}
+                    </span>
+                    <span className="mt-0.5 block text-[10px] font-semibold tracking-wider text-stone-400 uppercase">
+                        {item.label}
+                    </span>
+                </div>
+            ))}
         </div>
     );
 }

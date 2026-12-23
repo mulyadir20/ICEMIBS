@@ -2,27 +2,34 @@ import SectionHeading from './SectionHeading';
 
 export default function Topics({ conference }) {
     return (
-        <section id="tema" className="relative overflow-hidden bg-white py-20 md:py-28">
-            <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
-            <div className="container relative mx-auto px-4 md:px-8">
+        <section id="tema" className="border-y border-stone-200/60 bg-cream py-20 md:py-24">
+            <div className="container mx-auto px-4 md:px-8">
                 <SectionHeading
                     eyebrow="Call for Papers"
-                    title="Topik Konferensi"
-                    description="Abstrak dan makalah dapat diajukan pada salah satu topik berikut."
+                    title="Tema & Sub-tema"
+                    description="Abstrak dan makalah dapat diajukan pada salah satu sub-tema berikut."
                 />
 
-                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <blockquote className="mx-auto max-w-3xl rounded-2xl border border-gold/30 bg-white p-6 text-center md:p-8">
+                    <p className="text-[10px] font-bold tracking-[0.2em] text-gold uppercase">
+                        Main Theme
+                    </p>
+                    <p className="mt-3 font-heading text-base leading-snug font-semibold text-stone-900 md:text-lg">
+                        {conference.theme}
+                    </p>
+                    <p className="mt-2 text-sm text-stone-500 italic">{conference.theme_id}</p>
+                </blockquote>
+
+                <div className="mx-auto mt-10 grid max-w-4xl gap-3 sm:grid-cols-2">
                     {conference.topics.map((topic, index) => (
                         <div
                             key={topic}
-                            className="group flex items-start gap-4 rounded-2xl border border-stone-200/80 bg-cream/60 p-5 transition-all duration-300 hover:border-gold/50 hover:bg-gold-light"
+                            className="flex items-start gap-3 rounded-xl border border-stone-200 bg-white px-4 py-3"
                         >
-                            <span className="font-heading text-sm font-extrabold text-gold/70 transition-colors group-hover:text-gold">
+                            <span className="mt-0.5 font-heading text-xs font-bold text-gold">
                                 {String(index + 1).padStart(2, '0')}
                             </span>
-                            <p className="text-sm leading-relaxed font-medium text-stone-700 group-hover:text-stone-900">
-                                {topic}
-                            </p>
+                            <p className="text-sm leading-relaxed text-stone-600">{topic}</p>
                         </div>
                     ))}
                 </div>

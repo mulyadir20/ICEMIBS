@@ -7,10 +7,9 @@ export default function FloatingWhatsApp({ conference }) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Hubungi panitia via WhatsApp"
-            className="group fixed right-5 bottom-5 z-40 flex items-center gap-2 rounded-full bg-emerald-600 px-4 py-3 text-white shadow-xl shadow-emerald-900/30 transition-all hover:scale-105 hover:bg-emerald-700"
+            className="fixed right-5 bottom-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-600 text-white shadow-lg transition-colors hover:bg-emerald-700"
         >
-            <ion-icon name="logo-whatsapp" class="text-2xl"></ion-icon>
-            <span className="hidden text-sm font-semibold sm:inline">Hubungi Panitia</span>
+            <ion-icon name="logo-whatsapp" class="text-3xl"></ion-icon>
         </a>
     );
 }
