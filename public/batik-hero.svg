@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <g id="rosette">
+      <g fill="#D9B36C" fill-opacity="0.13" stroke="#E9CE9B" stroke-opacity="0.4" stroke-width="1.2">
+        <ellipse cx="0" cy="-26" rx="9" ry="19"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-26" rx="9" ry="19" transform="rotate(315)"/>
+      </g>
+      <circle r="14" fill="#0F3050" fill-opacity="0.5" stroke="#E9CE9B" stroke-opacity="0.42" stroke-width="1.2"/>
+      <circle r="6" fill="#D9B36C" fill-opacity="0.5"/>
+      <circle r="2.2" fill="#F4E3C2" fill-opacity="0.68"/>
+    </g>
+    <g id="ceplok">
+      <path d="M0 -22 L16 0 L0 22 L-16 0 Z" fill="#D9B36C" fill-opacity="0.1" stroke="#E9CE9B" stroke-opacity="0.38" stroke-width="1.2"/>
+      <path d="M0 -12 L8.5 0 L0 12 L-8.5 0 Z" fill="none" stroke="#E9CE9B" stroke-opacity="0.3" stroke-width="1"/>
+      <circle r="2.6" fill="#D9B36C" fill-opacity="0.5"/>
+    </g>
+  </defs>
+
+  <!-- Bidang intan biru lembut -->
+  <g fill="#1B4A74" fill-opacity="0.28">
+    <path d="M120 0 L240 120 L120 240 L0 120 Z"/>
+  </g>
+
+  <!-- Pita parang bergelombang -->
+  <g fill="none" stroke="#D9B36C" stroke-linecap="round">
+    <path d="M0 60 C 40 -10, 80 -10, 120 60 C 160 130, 200 130, 240 60" stroke-width="1.6" stroke-opacity="0.26"/>
+    <path d="M0 78 C 40 8, 80 8, 120 78 C 160 148, 200 148, 240 78" stroke-width="1.2" stroke-opacity="0.15"/>
+    <path d="M0 42 C 40 -28, 80 -28, 120 42 C 160 112, 200 112, 240 42" stroke-width="1.2" stroke-opacity="0.13"/>
+    <path d="M0 180 C 40 110, 80 110, 120 180 C 160 250, 200 250, 240 180" stroke-width="1.6" stroke-opacity="0.26"/>
+    <path d="M0 198 C 40 128, 80 128, 120 198 C 160 268, 200 268, 240 198" stroke-width="1.2" stroke-opacity="0.15"/>
+    <path d="M0 162 C 40 92, 80 92, 120 162 C 160 232, 200 232, 240 162" stroke-width="1.2" stroke-opacity="0.13"/>
+  </g>
+
+  <!-- Kisi intan -->
+  <g fill="none" stroke="#E9CE9B" stroke-width="1.1" stroke-opacity="0.15">
+    <path d="M120 0 L240 120 L120 240 L0 120 Z"/>
+    <path d="M120 30 L210 120 L120 210 L30 120 Z" stroke-opacity="0.09"/>
+  </g>
+
+  <!-- Rosette & ceplok -->
+  <use href="#rosette" x="120" y="120"/>
+  <use href="#rosette" x="0" y="0"/>
+  <use href="#rosette" x="240" y="0"/>
+  <use href="#rosette" x="0" y="240"/>
+  <use href="#rosette" x="240" y="240"/>
+  <use href="#ceplok" x="120" y="0"/>
+  <use href="#ceplok" x="0" y="120"/>
+  <use href="#ceplok" x="240" y="120"/>
+  <use href="#ceplok" x="120" y="240"/>
+  <g opacity="0.8">
+    <use href="#ceplok" x="60" y="60"/>
+    <use href="#ceplok" x="180" y="60"/>
+    <use href="#ceplok" x="60" y="180"/>
+    <use href="#ceplok" x="180" y="180"/>
+  </g>
+</svg>
