@@ -106,7 +106,86 @@ body {
             0 24px 44px -20px rgba(10, 33, 64, 0.6);
     }
 
-    /* Banner hero: batik biru–emas */
+    /* Panel "Tentang" mengambang: miring halus mengikuti pointer */
+    .about-float-scene {
+        --about-px: 0;
+        --about-py: 0;
+        --about-tilt-x: 0deg;
+        --about-tilt-y: 0deg;
+        --about-lift: 0px;
+        --about-glow: 0;
+        --about-glow-x: 50%;
+        --about-glow-y: 42%;
+        perspective: 1800px;
+    }
+
+    .about-float-panel {
+        transform: translate3d(0, var(--about-lift), 0)
+            rotateX(var(--about-tilt-x)) rotateY(var(--about-tilt-y));
+        transform-style: preserve-3d;
+        box-shadow:
+            0 -24px 54px -32px rgba(2, 10, 25, 0.9),
+            inset 0 1px 0 rgba(255, 255, 255, 0.7),
+            0 34px 66px -34px rgba(2, 10, 25, 0.95);
+        transition: box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        will-change: transform;
+    }
+
+    .about-float-scene[data-active='true'] .about-float-panel {
+        box-shadow:
+            0 -28px 62px -32px rgba(2, 10, 25, 0.9),
+            inset 0 1px 0 rgba(255, 255, 255, 0.82),
+            0 48px 88px -36px rgba(2, 10, 25, 0.98),
+            0 22px 54px -38px rgba(197, 160, 89, 0.38);
+    }
+
+    .about-float-sheen {
+        background: radial-gradient(
+            40rem circle at var(--about-glow-x) var(--about-glow-y),
+            rgba(255, 255, 255, 0.9) 0%,
+            rgba(197, 160, 89, 0.14) 34%,
+            rgba(197, 160, 89, 0) 62%
+        );
+        opacity: var(--about-glow);
+    }
+
+    .about-float-hairline {
+        opacity: 0.85;
+        transition:
+            transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+            opacity 0.4s ease,
+            box-shadow 0.5s ease;
+    }
+
+    .about-float-scene[data-active='true'] .about-float-hairline {
+        opacity: 1;
+        transform: scaleX(1.05);
+        box-shadow: 0 0 18px rgba(197, 160, 89, 0.5);
+    }
+
+    .about-float-photo {
+        transform: translate3d(
+            calc(var(--about-px) * -5px),
+            calc(var(--about-py) * -4px),
+            0
+        );
+    }
+
+    .about-float-badge {
+        transform: translate3d(
+            calc(var(--about-px) * -12px),
+            calc(var(--about-py) * -9px),
+            0
+        );
+        box-shadow: 0 16px 32px -16px rgba(5, 15, 35, 0.85);
+        transition: box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .about-float-scene[data-active='true'] .about-float-badge {
+        box-shadow: 0 22px 42px -18px rgba(5, 15, 35, 0.92);
+    }
+
+    /* Banner hero: batik biru—emas */
     .hero-batik {
         background:
             radial-gradient(
@@ -450,5 +529,17 @@ body {
 
     .tl-pulse {
         animation: none;
+    }
+
+    .about-float-panel,
+    .about-float-photo,
+    .about-float-badge,
+    .about-float-hairline {
+        transform: none !important;
+        transition: none;
+    }
+
+    .about-float-sheen {
+        display: none;
     }
 }
