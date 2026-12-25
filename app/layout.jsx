@@ -23,9 +23,6 @@ export const metadata = {
     },
     description:
         'The 1st International Conference on Educational Management and Islamic Boarding School Studies (ICEMIBS) 2027 — 21–22 Juli 2027, Bogor, Indonesia.',
-    icons: {
-        icon: '/favicon.svg',
-    },
 };
 
 export const viewport = {

@@ -11,7 +11,18 @@ export default function Navbar({ conference, lang, t }) {
         <header className="sticky top-0 z-50 -mb-[4.75rem] px-3 pt-3 md:-mb-[5.25rem] md:px-6 md:pt-4">
             <div className="glass-header mx-auto flex h-16 max-w-6xl items-center justify-between rounded-2xl px-4 md:h-[4.25rem] md:px-6">
                 {/* Wordmark kaca */}
-                <a href="#beranda" className="group flex items-center gap-2">
+                <a
+                    href="#beranda"
+                    className="group flex items-center gap-2 md:gap-2.5"
+                    aria-label="ICEMIBS 2027"
+                >
+                    <img
+                        src="/logo-stit-mark.png"
+                        alt=""
+                        width="392"
+                        height="560"
+                        className="h-8 w-auto shrink-0 md:h-10"
+                    />
                     <span className="wordmark-glass font-heading text-xl font-extrabold tracking-tight transition-opacity duration-300 group-hover:opacity-85">
                         ICEMIBS
                     </span>

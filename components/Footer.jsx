@@ -10,7 +10,16 @@ export default function Footer({ conference, t }) {
                 <div className="container mx-auto grid gap-10 px-4 py-14 md:grid-cols-3 md:px-8">
                     {/* Brand */}
                     <div>
-                        <div className="flex items-center gap-2">
+                        <img
+                            src="/logo-stit-al-wafi.png"
+                            alt="Logo Sekolah Tinggi Ilmu Tarbiyah Al Wafi Bogor"
+                            width="905"
+                            height="874"
+                            loading="lazy"
+                            decoding="async"
+                            className="h-auto w-44"
+                        />
+                        <div className="mt-5 flex items-center gap-2">
                             <span className="font-heading text-lg font-extrabold text-white">
                                 ICEMIBS
                             </span>
@@ -18,7 +27,7 @@ export default function Footer({ conference, t }) {
                                 2027
                             </span>
                         </div>
-                        <p className="mt-4 text-sm leading-relaxed">{conference.full_name}</p>
+                        <p className="mt-3 text-sm leading-relaxed">{conference.full_name}</p>
                         <p className="mt-3 text-xs">
                             {conference.date} · {conference.venue}
                         </p>
